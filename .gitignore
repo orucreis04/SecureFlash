@@ -1,0 +1,39 @@
+# Python/runtime
+__pycache__/
+*.py[cod]
+.venv/
+.venv-linux/
+.pytest_cache/
+
+# IDE/local files
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# Personal biometric/runtime data
+encrypted_faces/*
+!encrypted_faces/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+decrypted.png
+temp.png
+*.jpg
+*.jpeg
+*.png
+*.enc
+
+# Local secrets and device state
+.env
+secret.key
+allowed_disks.json
+hidden_volumes.json
+user_emails.json
+log.json
+*.log
+
+# Nested/old project copies
+phantom-net/

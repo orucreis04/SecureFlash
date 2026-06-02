@@ -1,0 +1,8 @@
+cryptography
+deepface
+numpy
+opencv-python
+pillow
+psutil
+pyinstaller
+tf-keras
